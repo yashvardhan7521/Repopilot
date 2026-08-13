@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repopilot"
+version = "0.1.0"
+description = "A safe, transparent GitHub repository installer"
+requires-python = ">=3.10"
+
+[project.scripts]
+repopilot = "repopilot.cli:main"
